@@ -3,7 +3,7 @@ Charlie Martin
 13 novembre 2023
 
 ## Description de la cliente
-Mme Durand est une développeuse web full stack qui travaille en freelance depuis plus de 10 ans, elle fait du développement à la demande dans diverse technologie tel que:
+Mme Durand est une développeuse web full stack qui travaille en freelance depuis plus de 10 ans, elle fait du développement à la demande dans diverse technologie tel que :
 * back-end en node JS
 * front-end en JS  
 
@@ -12,7 +12,7 @@ Elle travaille avec des framework comme react, Vue, angular ou encore Django en 
 * des vps 
 * d'autre hebergement de type cloud
 
-Elle s'occupe aussi de la maintenance à la demande du client comme les mises à jour et les interventions en cas de pannes sur les sites, elle travaille dans la plupart du temps avec des petites voire très petites entreprises  
+Elle s'occupe aussi de la maintenance à la demande du client comme les mises à jour et les interventions en cas de pannes sur les sites, elle travaille dans la plupart du temps avec des petites voire très petites entreprises.  
 
 ## Objectif de la cliente
 Dans le cardre de son travail Mme Durand souhaite faire développer une application permettant de centraliser la gestion de la maintenance de plusieurs site web pour des petits ou très petites entreprises.
