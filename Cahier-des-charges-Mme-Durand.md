@@ -7,6 +7,10 @@ Mme Durand est une développeuse web full stack qui travaille en freelance depui
 * back-end en node JS
 * front-end en JS  
 
-elle travaile
+Elle travaille avec des framework comme react, Vue, angular ou encore Django en python. Pour la mise en production, elle utilise différent type d'hébergement comme : 
+* des serveurs dédiés
+* des vps 
+* d'autre hebergement de type cloud
+
 ## Objectif de la cliente
 Dans le cardre de son travail Mme Durand souhaite faire développer une application permettant de centraliser la gestion de la maintenance de plusieurs site web pour des petits ou très petites entreprises.
