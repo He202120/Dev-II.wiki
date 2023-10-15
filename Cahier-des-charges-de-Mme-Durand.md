@@ -31,7 +31,7 @@ En ce qui concerne le MVP il regroupera les fonctionnalités de base comme le da
 ## Demandes fonctionnelles
 
 ### Objectifs principaux
-La cliente souhaite un logiciel lui permettant de centraliser les différents sites de ses clients. Ils devront être regroupé sur un dashboard avec des indicateurs de performances comme un indicateur sur l'état des sites avec par exemple:
+La cliente souhaite un logiciel développé en python lui permettant de centraliser les différents sites de ses clients. Ils devront être regroupé sur un dashboard avec des indicateurs de performances comme un indicateur sur l'état des sites avec par exemple:
 * La joignabilité 
 * Les perfomances sont-elles suffisantes
 * L'état de fonctionnement
