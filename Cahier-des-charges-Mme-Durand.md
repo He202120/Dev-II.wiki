@@ -2,7 +2,7 @@
 Charlie Martin  
 13 novembre 2023
 
-## Description de la client
+## Description de la cliente
 Mme Durand est une développeuse web full stack qui travaille en freelance depuis plus de 10 ans, elle fait du développement à la demande dans diverse technologie tel que:
 * back-end en node JS
 * front-end en JS  
