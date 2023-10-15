@@ -19,3 +19,5 @@ Dans le cadre de son travail et pour gagner d'avantage de temps à consacrer au 
 
 ## Les intervenants
 Du coté client nous avons Mme Durand qui est une développeuse web full stack s'occupant de la maintenance de plusieurs sites se trouvant sur des hebergeurs différents. Le prestataire est M.Charlier développeur en freelance depuis 5ans, il a l'habitude de travailler en python et s'occupe de maintenance serveur depuis 2ans.
+
+## Les utilisateurs et public cible
