@@ -53,4 +53,4 @@ Etant donné que la client travaille avec plusieurs types de sites web comme:
 Le logiciel devra être capable de s'adapter à cette diversité et ainsi fournir les outils adéquats en fonction du type de site analysé. La cliente doit être capable de configurer site par site les tests à appliquer.
 
 ### Système de notification
-La cliente souhaite avoir la possibilité de recevoir des notifications sur son poste de travail en cas de problème avec un site. Cependant, il devra
+La cliente souhaite avoir la possibilité de recevoir des notifications sur son poste de travail en cas de problème avec un site. Cependant,  il devra être paramètrable comme par exemple pour les week-ends, les soirées ou encore les vacances.
