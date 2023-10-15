@@ -1,5 +1,5 @@
 # Cahier des charges du projet de Mme Durand
-Charlie Martin  
+Charlier Martin  
 13 novembre 2023
 
 ## Description de la cliente
