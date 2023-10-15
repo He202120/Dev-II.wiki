@@ -57,3 +57,5 @@ La cliente souhaite avoir la possibilité de recevoir des notifications sous for
 
 ### Gestion de la maintenance 
 La cliente souhaite prendre en main la maintenance si le logiciel est bien développé en python.
+
+## Le coût du projet 
