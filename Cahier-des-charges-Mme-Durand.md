@@ -27,3 +27,7 @@ Le programme sera exploité par Mme Durand dans la gestion de maintenance des si
 Les intervenants se sont accordés sur une réunion de feedback toutes les deux semaines. Cette présentation sera réalisée par M.Charlier pour Mme.Durand qui pourra évaluer l'avancée du projet et si il y a des modifications a faire.
 
 En ce qui concerne le MVP il regroupera les fonctionnalités de base comme le dashboard avec l'indicateur de performances et la détection des erreurs. Mme Durand devra validé l'adéquation des services sur base du prototype du point de vue fonctionnel.
+
+## Demandes fonctionnelles
+
+### Sécurité du service
