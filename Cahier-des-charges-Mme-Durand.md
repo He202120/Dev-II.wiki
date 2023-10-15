@@ -50,4 +50,4 @@ Etant donné que la client travaille avec plusieurs types de sites web comme:
 * Des CMS
 * Des sites dynamiques sur-mesure
 
-Le logiciel devra être capable de s'adapater à cette diversité et ainsi fournir les outils adéquats en fonction du type de site analysé.
+Le logiciel devra être capable de s'adapter à cette diversité et ainsi fournir les outils adéquats en fonction du type de site analysé.
