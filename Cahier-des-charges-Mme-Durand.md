@@ -15,4 +15,4 @@ Elle travaille avec des framework comme react, Vue, angular ou encore Django en 
 Elle s'occupe aussi de la maintenance à la demande du client comme les mises à jour et les interventions en cas de pannes sur les sites, elle travaille dans la plupart du temps avec des petites voire très petites entreprises.  
 
 ## Objectif de la cliente
-Dans le cardre de son travail Mme Durand souhaite faire développer une application permettant de centraliser la gestion de la maintenance de plusieurs site web pour des petits ou très petites entreprises.
+Dans le cadre de son travail Mme Durand souhaite faire développer une application permettant de centraliser la gestion de la maintenance de plusieurs site web sur une interface web.
