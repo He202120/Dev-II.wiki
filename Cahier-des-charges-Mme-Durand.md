@@ -22,3 +22,8 @@ Du coté client nous avons Mme Durand qui est une développeuse web full stack s
 
 ## Les utilisateurs et public cible
 Le programme sera exploité par Mme Durand dans la gestion de maintenance des sites web de ses clients. Il y aura aussi des avantages pour les clients qui auront de meilleures temps de réactions en ce qui concerne la gestion d'erreurs pour leurs sites web.
+
+## Planification et organisation
+Les intervenants se sont accordés sur une réunion de feedback toutes les deux semaines. Cette présentation sera réalisée par M.Charlier pour Mme.Durand qui pourra évaluer l'avancée du projet et si il y a des modifications a faire.
+
+En ce qui concerne le MVP il regroupera les fonctionnalités de base comme le dashboard avec l'indicateur de performances et la détection des erreurs. Mme Durand devra validé l'adéquation des services sur base du prototype du point de vue fonctionnel.
