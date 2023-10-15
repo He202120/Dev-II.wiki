@@ -59,4 +59,5 @@ La cliente souhaite avoir la possibilité de recevoir des notifications sous for
 La cliente souhaite prendre en main la maintenance si le logiciel est bien développé en python.
 
 ## Le coût du projet 
-estimation du temps de travail: 
+estimation du temps de travail: 300 heures
+tarif par heure: 25€/h
