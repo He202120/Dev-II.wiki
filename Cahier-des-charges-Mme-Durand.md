@@ -12,7 +12,7 @@ Elle travaille avec des framework comme react, Vue, angular ou encore Django en 
 * des vps 
 * d'autre hebergement de type cloud
 
-Elle s'occupe aussi de la maintenance comme les mises à jour et les interventions en cas de problème  
+Elle s'occupe aussi de la maintenance comme les mises à jour et les interventions en cas de problème, elle travaille dans la plupart du temps avec des petites voire très petites entreprises  
 
 ## Objectif de la cliente
 Dans le cardre de son travail Mme Durand souhaite faire développer une application permettant de centraliser la gestion de la maintenance de plusieurs site web pour des petits ou très petites entreprises.
