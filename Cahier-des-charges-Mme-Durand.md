@@ -30,4 +30,11 @@ En ce qui concerne le MVP il regroupera les fonctionnalités de base comme le da
 
 ## Demandes fonctionnelles
 
-### Sécurité du service
+### Objectifs principaux
+La cliente souhaite un logiciel lui permettant de centraliser les différents sites de ses clients. Ils devront être regroupé sur un dashboard avec des indicateurs de performances comme un indicateur sur l'état des sites avec par exemple:
+* La joignabilité 
+* Les perfomances sont-elles suffisantes
+* L'état de fonctionnement
+
+### La Gestion des erreurs
+Le logiciel devra aussi être capable de fournir des indices sur ce qui pose problème avec par exemple un indicateur de performance qui serait capable de fournir les délais ou temps de chargement de la page
