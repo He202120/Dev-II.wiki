@@ -37,4 +37,9 @@ La cliente souhaite un logiciel lui permettant de centraliser les différents si
 * L'état de fonctionnement
 
 ### La Gestion des erreurs
-Le logiciel devra aussi être capable de fournir des indices sur ce qui pose problème avec par exemple un indicateur de performance qui serait capable de fournir les délais ou temps de chargement de la page. Il devra aussi être capable de diagnostiquer si il s'agit d'une erreur dans le code du site avec par exemple une [Error 500](https://developer.mozilla.org/fr/docs/Web/HTTP/Status/500) en http, une erreur du coté serveur ou encore une erreur au niveau de la connectivité ip.
+Le logiciel devra aussi être capable de fournir des indices sur ce qui pose problème avec par exemple un indicateur de performance qui pourrait fournir les délais ou temps de chargement de la page. Il devra aussi être capable de diagnostiquer si il s'agit d'une erreur dans le code du site avec par exemple une [Error 500](https://developer.mozilla.org/fr/docs/Web/HTTP/Status/500) en http, une erreur du coté serveur ou encore une erreur au niveau de la connectivité ip.
+
+### Une interface en ligne de commande
+Pour plus de précision le logiciel doit être capable d'investiguer sur un site en particulier pour une meilleure prise en main de la part de la cliente, l'interface sera réalisé en ligne de commande. Il devra être capable de fournir des informations sur un site en particulier tel que:
+* Les ports ouverts
+* Le temps de chargement de la page d'accueil du site
