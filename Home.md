@@ -1,8 +1,1 @@
-# Cahier des charges du projet de Mme Durand
-Charlie Martin  
-13 novembre 2023
-
-## Description de la client
-
-## Objectif de la cliente
-Dans le cardre de son travail Mme Durand souhaite faire programmer une application permettant de centraliser la gestion de la maintenance de plusieurs site web pour des petits ou très petites entreprises.
+Bienvenue sur le git hub Développement informatique de Charlier Martin 2TL2
