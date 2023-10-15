@@ -43,3 +43,11 @@ Le logiciel devra aussi être capable de fournir des indices sur ce qui pose pro
 Pour plus de précision le logiciel doit être capable d'investiguer sur un site en particulier pour une meilleure prise en main de la part de la cliente, l'interface sera réalisé en ligne de commande. Il devra être capable de fournir des informations sur un site en particulier tel que:
 * Les ports ouverts
 * Le temps de chargement de la page d'accueil du site
+
+### Prise en charge de la diversité des sites
+Etant donné que la client travaille avec plusieurs types de sites web comme:
+* Des sites statique
+* Des CMS
+* Des sites dynamiques sur-mesure
+
+Le logiciel devra être capable de s'adapater à cette diversité et ainsi fournir les outils adéquats en fonction du type de site analysé.
