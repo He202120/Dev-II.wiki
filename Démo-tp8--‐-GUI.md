@@ -5,5 +5,5 @@ Voici un lien ci-dessous de la réalisation du TP8:
 https://www.youtube.com/watch?v=rZjWPvzVrQY
 
 ## Réalisation du tp
-Pour la première partie du TP, il nous était demandé de créer une interface graphique possédant deux zones de texte, un bouton et un affichage. Le programme devait effectuer l'addition des deux nombres tout en gérant les cas d'erreur.
+Pour la première partie du TP, il nous était demandé de créer une interface graphique possédant deux zones de texte, un bouton et un affichage. Le programme devait effectuer l'addition des deux nombres tout en gérant les cas d'erreur.  
 La seconde partie du TP était presque identique au premier exercice mais devait en plus posséder trois autres boutons, un pour la division, un pour la soustraction et un pour la multiplication.
