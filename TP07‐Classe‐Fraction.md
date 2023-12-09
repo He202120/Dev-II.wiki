@@ -7,8 +7,8 @@ Cette classe permet de créer un objet fraction sur lequel différentes méthode
 ## La gestion des erreurs 
 Etant donnée que la classe Fraction s'occupe de créer une fraction nous devions absolument faire attention à deux choses l'une est lors de la création il fallait absolument empêcher l'initialisation d'une fraction avec un dénominateur à 0 ou autre chose qu'un nombre pour les deux attibuts pour éviter cela j'ai placé une raise ValueError (voir ci-dessous) qui se declenche lorsque l'utilisateur introduit 0 au numéro ou lorsque l'utiliseur rentre une valeur qui ne correspond pas à un chiffre.  
   
-`if den == 0 or not isinstance(den,int) or not isinstance(num,int):                                                                                           
-     raise ValueError("Les deux composants doivent être des entiers et le dénominateur ne peut pas être 0")`
+```if den == 0 or not isinstance(den,int) or not isinstance(num,int):
+            raise ValueError("Les deux composants doivent être des entiers et le dénominateur ne peut pas être 0")```
 
 L'autre cas à prendre en compte est lors de la division de deux fraction étant donné que le numérateur de la fraction du dessous passe au dénominateur pour cela le programme déclenche une ZeroDivisonError (voir ci-dessous) lors que le numérateur de l'autre objet vaut 0.  
   
