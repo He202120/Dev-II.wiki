@@ -1,5 +1,5 @@
 # Présentation du la classe fraction du tp7
-Voice le code de ma classe [Fraction](https://github.com/He202120/Dev-II/blob/main/TP-07-Classe-Fraction.py) et de ses [testes](https://github.com/He202120/Dev-II/blob/main/TP-07-TEST.py)  
+Voice le code de ma classe [Fraction](https://github.com/He202120/Dev-II/blob/main/TP-07-Classe-Fraction.py) et de ses [testes](https://github.com/He202120/Dev-II/blob/main/TP-07-TEST.py)  et voici la vidéo de [présentation](https://www.youtube.com/watch?v=JoNRa-Q9adQ)
 
 ## Programmation Orienté Objet
 Cette classe permet de créer un objet fraction sur lequel différentes méthodes orienté objet tels que les accesseur qui servent à nous renvoyer des informations sur les attributs de la classe, Nous avon aussi la surchage des opérateurs qui nous perment de redéfinir la signification des opérateur en fonction de la classe avec comme exemple la fonction "__add__" ou "__sub__. Une autre utilisation de programmation orienté objet est l'encapsulation qui consiste à empêcher l'accès aux données par un autre moyen que les services proposés (attributs et méthodes).
