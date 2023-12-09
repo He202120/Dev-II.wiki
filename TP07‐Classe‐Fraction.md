@@ -9,6 +9,12 @@ Etant donnée que la classe Fraction s'occupe de créer une fraction nous devion
   
 `raise ValueError("Les deux composants doivent être des entiers et le dénominateur ne peut pas être 0")`
 
+## Les différents testes effectués sur la classe
+
+![image](https://github.com/He202120/Dev-II/assets/92528729/bc63b2f4-ffd6-4cd1-88ec-f4722191b290)
+
+
+
 L'autre cas à prendre en compte est lors de la division de deux fraction étant donné que le numérateur de la fraction du dessous passe au dénominateur pour cela le programme déclenche une ZeroDivisonError (voir ci-dessous) lors que le numérateur de l'autre objet vaut 0.  
   
 `raise ZeroDivisionError("division par 0 impossible")`
