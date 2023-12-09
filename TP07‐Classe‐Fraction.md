@@ -19,10 +19,10 @@ L'autre cas à prendre en compte est lors de la division de deux fraction étant
 ![image](https://github.com/He202120/Dev-II/assets/92528729/bc63b2f4-ffd6-4cd1-88ec-f4722191b290)
 
 ### Ainsi que les testes avec 0
-Lors de la création
-![image](https://github.com/He202120/Dev-II/assets/92528729/0a8fa6ec-54d8-4f77-8c7c-a85b0db7e796)
-Lors de la division 
-![image](https://github.com/He202120/Dev-II/assets/92528729/a8f4f6c4-bc81-444a-82e6-cd88f02c0226)
+Lors de la création  
+![image](https://github.com/He202120/Dev-II/assets/92528729/0a8fa6ec-54d8-4f77-8c7c-a85b0db7e796)  
+Lors de la division   
+![image](https://github.com/He202120/Dev-II/assets/92528729/a8f4f6c4-bc81-444a-82e6-cd88f02c0226)  
 
 
 
