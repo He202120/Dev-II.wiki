@@ -6,4 +6,5 @@ Cette classe permet de créer un objet fraction sur lequel différentes méthode
 
 ## La gestion des erreurs 
 Etant donnée que la classe Fraction s'occupe de créer une fraction nous devions absolument faire attention à deux choses l'une est lors de la création il fallait absolument empêcher l'initialisation d'une fraction avec un dénominateur à 0 ou autre chose qu'un nombre pour les deux attibuts pour éviter cela j'ai placé une raise ValueError (voir ci-dessous) qui se declenche lorsque l'utilisateur introduit 0 au numéro ou lorsque l'utiliseur rentre une valeur qui ne correspond pas à un chiffre.  
+  
 `raise ValueError("Les deux composants doivent être des entiers et le dénominateur ne peut pas être 0")`
