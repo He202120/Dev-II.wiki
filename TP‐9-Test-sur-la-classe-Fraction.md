@@ -6,5 +6,5 @@ Voici un tableau excel qui présente les différents tests effectués sur la cla
 Cette vidéo présente une démonstration des tests effectués et une explication du code coverage.  
 Voici le [lien](https://www.youtube.com/watch?v=v00yd3cxTvI) de la vidéo.
 ## Lien vers le code
-[classe fraction du tp09](https://github.com/He202120/Dev-II/blob/main/TP-09-Classe-Fraction.py)
+[classe fraction du tp09](https://github.com/He202120/Dev-II/blob/main/TP-09-Classe-Fraction.py)  
 [test de la classe fraction](https://github.com/He202120/Dev-II/blob/main/TP09-Test-Classe-Fraction.py)
