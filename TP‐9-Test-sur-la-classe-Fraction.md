@@ -8,3 +8,5 @@ Voici le [lien](https://www.youtube.com/watch?v=v00yd3cxTvI) de la vidéo.
 ## Lien vers le code
 [classe fraction du tp09](https://github.com/He202120/Dev-II/blob/main/TP-09-Classe-Fraction.py)  
 [test de la classe fraction](https://github.com/He202120/Dev-II/blob/main/TP09-Test-Classe-Fraction.py)
+## Code coverage obtenu
+![image](https://github.com/He202120/Dev-II/assets/92528729/ba8bd7f8-d178-47f7-b4a5-ecc3e5cde41f)
